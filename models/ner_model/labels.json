@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "O",
+    "B-PER",
+    "I-PER",
+    "B-LOC",
+    "I-LOC",
+    "B-ORG",
+    "I-ORG",
+    "B-TIME",
+    "I-TIME",
+    "B-MONEY",
+    "I-MONEY"
+  ],
+  "metrics": {
+    "eval_loss": 0.424995481967926,
+    "eval_precision": 0.75,
+    "eval_recall": 0.75,
+    "eval_f1": 0.75,
+    "eval_accuracy": 0.9172932330827067,
+    "eval_runtime": 0.0377,
+    "eval_samples_per_second": 344.691,
+    "eval_steps_per_second": 53.029,
+    "epoch": 3.0
+  }
+}

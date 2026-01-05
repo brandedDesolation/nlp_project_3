@@ -1,0 +1,349 @@
+[
+  {
+    "text": "Microsoft reported quarterly earnings of $20 billion at Seattle headquarters.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "Seattle"
+      ],
+      "Organization": [
+        "Microsoft"
+      ],
+      "Time": [],
+      "Currency": [
+        "$20 billion"
+      ]
+    }
+  },
+  {
+    "text": "African Union summit addressed climate change in Addis Ababa this week.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "Addis Ababa"
+      ],
+      "Organization": [
+        "African Union"
+      ],
+      "Time": [
+        "this week"
+      ],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Lionel Messi won Ballon d'Or for eighth time in Paris ceremony.",
+    "ground_truth": {
+      "Person": [
+        "Lionel Messi"
+      ],
+      "Location": [
+        "Paris"
+      ],
+      "Organization": [],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Australian Prime Minister announced new immigration policy in Canberra.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "Canberra"
+      ],
+      "Organization": [],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "FIFA President Infantino confirmed World Cup expansion to 48 teams by 2026.",
+    "ground_truth": {
+      "Person": [
+        "Infantino"
+      ],
+      "Location": [],
+      "Organization": [
+        "FIFA",
+        "World Cup"
+      ],
+      "Time": [
+        "2026"
+      ],
+      "Currency": []
+    }
+  },
+  {
+    "text": "President Biden visited Paris last Tuesday for NATO summit.",
+    "ground_truth": {
+      "Person": [
+        "Biden"
+      ],
+      "Location": [
+        "Paris"
+      ],
+      "Organization": [
+        "NATO"
+      ],
+      "Time": [
+        "last Tuesday"
+      ],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Conference scheduled for next Tuesday in London convention center.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "London"
+      ],
+      "Organization": [],
+      "Time": [
+        "next Tuesday"
+      ],
+      "Currency": []
+    }
+  },
+  {
+    "text": "NBA commissioner Adam Silver announced new TV deal worth $75 billion.",
+    "ground_truth": {
+      "Person": [
+        "Adam Silver"
+      ],
+      "Location": [],
+      "Organization": [
+        "NBA"
+      ],
+      "Time": [],
+      "Currency": [
+        "$75 billion"
+      ]
+    }
+  },
+  {
+    "text": "South Korean President Yoon visited Pentagon for security alliance talks.",
+    "ground_truth": {
+      "Person": [
+        "Yoon"
+      ],
+      "Location": [],
+      "Organization": [
+        "Pentagon"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "United Nations Secretary General called for ceasefire in Middle East conflict.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "Middle East"
+      ],
+      "Organization": [
+        "United Nations"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Sony announced PlayStation 6 development at Tokyo Game Show.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "Tokyo"
+      ],
+      "Organization": [
+        "Sony"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Mark Zuckerberg announced Meta investment of $15 billion in AI by 2025.",
+    "ground_truth": {
+      "Person": [
+        "Mark Zuckerberg"
+      ],
+      "Location": [],
+      "Organization": [
+        "Meta"
+      ],
+      "Time": [
+        "2025"
+      ],
+      "Currency": [
+        "$15 billion"
+      ]
+    }
+  },
+  {
+    "text": "Warren Buffett sold shares worth $8 billion last month.",
+    "ground_truth": {
+      "Person": [
+        "Warren Buffett"
+      ],
+      "Location": [],
+      "Organization": [],
+      "Time": [
+        "last month"
+      ],
+      "Currency": [
+        "$8 billion"
+      ]
+    }
+  },
+  {
+    "text": "Champions League final set for Istanbul between Manchester City and Inter Milan.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "Istanbul"
+      ],
+      "Organization": [
+        "Champions League",
+        "Manchester City",
+        "Inter Milan"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Moderna announced new cancer vaccine trials starting in Boston hospitals.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "Boston"
+      ],
+      "Organization": [
+        "Moderna"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Athlete Maria Santos broke world record in Tokyo Olympics.",
+    "ground_truth": {
+      "Person": [
+        "Maria Santos"
+      ],
+      "Location": [
+        "Tokyo"
+      ],
+      "Organization": [
+        "Olympics"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Reserve Bank of India cut interest rates to boost economic growth in Mumbai.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "Mumbai"
+      ],
+      "Organization": [
+        "Reserve Bank of India"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Zoom CEO Eric Yuan announced layoffs affecting 1500 employees.",
+    "ground_truth": {
+      "Person": [
+        "Eric Yuan"
+      ],
+      "Location": [],
+      "Organization": [
+        "Zoom"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Turkish President Erdogan inaugurated new bridge in Istanbul.",
+    "ground_truth": {
+      "Person": [
+        "Erdogan"
+      ],
+      "Location": [
+        "Istanbul"
+      ],
+      "Organization": [],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Brazilian President Lula attended G20 summit in New Delhi next month.",
+    "ground_truth": {
+      "Person": [
+        "Lula"
+      ],
+      "Location": [
+        "New Delhi"
+      ],
+      "Organization": [
+        "G20"
+      ],
+      "Time": [
+        "next month"
+      ],
+      "Currency": []
+    }
+  },
+  {
+    "text": "World Economic Forum opened in Davos with global leaders in attendance.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [
+        "Davos"
+      ],
+      "Organization": [
+        "World Economic Forum"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  },
+  {
+    "text": "Netflix lost 500 million dollars in Q2 earnings report.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [],
+      "Organization": [
+        "Netflix"
+      ],
+      "Time": [
+        "Q2"
+      ],
+      "Currency": [
+        "500 million dollars"
+      ]
+    }
+  },
+  {
+    "text": "Bank of Japan maintained negative interest rates despite inflation concerns.",
+    "ground_truth": {
+      "Person": [],
+      "Location": [],
+      "Organization": [
+        "Bank of Japan"
+      ],
+      "Time": [],
+      "Currency": []
+    }
+  }
+]
